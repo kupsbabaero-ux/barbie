@@ -1,0 +1,36 @@
+name: Daily Barbie and Friends EPG Update
+
+on:
+  schedule:
+    - cron: "0 16 * * *" # 12:00 AM PHT (UTC+8) araw-araw
+  workflow_dispatch: {} # para pwede mo i-run manually sa Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate XMLTV schedule
+        run: python scripts/generate_epg.py
+
+      - name: Commit and push updated EPG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg/epg.xml
+          if git diff --staged --quiet; then
+            echo "No EPG changes to commit."
+          else
+            git commit -m "chore(epg): daily update for Barbie and Friends"
+            git push
+          fi
