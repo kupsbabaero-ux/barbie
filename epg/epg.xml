@@ -4,76 +4,76 @@
     <display-name>Barbie and Friends</display-name>
     <icon src="https://example.com/barbie-and-friends.png" width="512" />
   </channel>
-  <programme start="20270101000000 +0800" stop="20270101010000 +0800" channel="barbie-and-friends">
+  <programme start="20270102000000 +0800" stop="20270102010000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101010000 +0800" stop="20270101020000 +0800" channel="barbie-and-friends">
+  <programme start="20270102010000 +0800" stop="20270102020000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101020000 +0800" stop="20270101030000 +0800" channel="barbie-and-friends">
+  <programme start="20270102020000 +0800" stop="20270102030000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101030000 +0800" stop="20270101040000 +0800" channel="barbie-and-friends">
+  <programme start="20270102030000 +0800" stop="20270102040000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101040000 +0800" stop="20270101050000 +0800" channel="barbie-and-friends">
+  <programme start="20270102040000 +0800" stop="20270102050000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101050000 +0800" stop="20270101060000 +0800" channel="barbie-and-friends">
+  <programme start="20270102050000 +0800" stop="20270102060000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101060000 +0800" stop="20270101070000 +0800" channel="barbie-and-friends">
+  <programme start="20270102060000 +0800" stop="20270102070000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101070000 +0800" stop="20270101080000 +0800" channel="barbie-and-friends">
+  <programme start="20270102070000 +0800" stop="20270102080000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101080000 +0800" stop="20270101090000 +0800" channel="barbie-and-friends">
+  <programme start="20270102080000 +0800" stop="20270102090000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101090000 +0800" stop="20270101100000 +0800" channel="barbie-and-friends">
+  <programme start="20270102090000 +0800" stop="20270102100000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101100000 +0800" stop="20270101110000 +0800" channel="barbie-and-friends">
+  <programme start="20270102100000 +0800" stop="20270102110000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101110000 +0800" stop="20270101120000 +0800" channel="barbie-and-friends">
+  <programme start="20270102110000 +0800" stop="20270102120000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101120000 +0800" stop="20270101130000 +0800" channel="barbie-and-friends">
+  <programme start="20270102120000 +0800" stop="20270102130000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101130000 +0800" stop="20270101140000 +0800" channel="barbie-and-friends">
+  <programme start="20270102130000 +0800" stop="20270102140000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101140000 +0800" stop="20270101150000 +0800" channel="barbie-and-friends">
+  <programme start="20270102140000 +0800" stop="20270102150000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101150000 +0800" stop="20270101160000 +0800" channel="barbie-and-friends">
+  <programme start="20270102150000 +0800" stop="20270102160000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101160000 +0800" stop="20270101170000 +0800" channel="barbie-and-friends">
+  <programme start="20270102160000 +0800" stop="20270102170000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101170000 +0800" stop="20270101180000 +0800" channel="barbie-and-friends">
+  <programme start="20270102170000 +0800" stop="20270102180000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101180000 +0800" stop="20270101190000 +0800" channel="barbie-and-friends">
+  <programme start="20270102180000 +0800" stop="20270102190000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101190000 +0800" stop="20270101200000 +0800" channel="barbie-and-friends">
+  <programme start="20270102190000 +0800" stop="20270102200000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101200000 +0800" stop="20270101210000 +0800" channel="barbie-and-friends">
+  <programme start="20270102200000 +0800" stop="20270102210000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101210000 +0800" stop="20270101220000 +0800" channel="barbie-and-friends">
+  <programme start="20270102210000 +0800" stop="20270102220000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101220000 +0800" stop="20270101230000 +0800" channel="barbie-and-friends">
+  <programme start="20270102220000 +0800" stop="20270102230000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
-  <programme start="20270101230000 +0800" stop="20270102000000 +0800" channel="barbie-and-friends">
+  <programme start="20270102230000 +0800" stop="20270103000000 +0800" channel="barbie-and-friends">
     <title lang="en">Barbie and Friends</title>
   </programme>
 </tv>
